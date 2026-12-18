@@ -1,20 +1,139 @@
-* {
-  box-sizing: border-box;
+header {
+  background: #145c43;
+  color: white;
+  padding: 30px;
+  text-align: center;
 }
 
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: #edf3f5;
-  color: #243b45;
-  min-width: 320px;
+header a {
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
 }
 
-a {
-  text-decoration: none;
-  color: #17665b;
+main {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px #00000015;
 }
 
-button, input {
-  font-family: inherit;
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+h2 {
+  color: #145c43;
+}
+
+.button, button {
+  background: #237a57;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccdcd4;
+  border-radius: 8px;
+  background: white;
+  color: #243b35;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  margin-bottom: 12px;
+  border: 1px solid #dce8e2;
+  border-radius: 10px;
+}
+
+.contact:hover {
+  background: #edf8f2;
+}
+
+.contact p {
+  margin: 5px 0;
+  color: #74857e;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #d5eee3;
+  color: #145c43;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.arrow {
+  margin-left: auto;
+  font-size: 25px;
+}
+
+.muted {
+  color: #74857e;
+}
+
+.profile {
+  text-align: center;
+  padding: 25px;
+}
+
+.large {
+  width: 90px;
+  height: 90px;
+  font-size: 30px;
+}
+
+.info {
+  background: #edf8f2;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.danger {
+  background: #c0392b;
+}
+
+form label {
+  display: block;
+  margin: 18px 0 8px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #74857e;
+}
+
+@media (max-width: 800px) {
+  main {
+    margin: 20px 15px;
+  }
 }
